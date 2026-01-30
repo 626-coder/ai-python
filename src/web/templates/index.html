@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 数据分析助手</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- 引入 ECharts 库 -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- 侧边栏 -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>AI 助手</h1>
+            </div>
+            <div class="sidebar-menu">
+                <div class="menu-item active">
+                    <span class="menu-icon">💬</span>
+                    <span>对话</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-icon">📊</span>
+                    <span>历史分析</span>
+                </div>
+                <div class="menu-item">
+                    <span class="menu-icon">⚙️</span>
+                    <span>设置</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 主内容区 -->
+        <div class="main-content">
+            <!-- 顶部导航栏 -->
+            <div class="top-nav">
+                <h2>数据分析对话</h2>
+                <div class="nav-actions">
+                    <button class="btn">新建对话</button>
+                    <button class="btn btn-outline">导出</button>
+                </div>
+            </div>
+
+            <!-- 对话区域 -->
+            <div class="chat-container" id="chat-container">
+                <!-- 系统消息 -->
+                <div class="message system-message">
+                    <div class="message-content">
+                        <p>你好！我是你的 AI 数据分析助手。请输入你的数据分析需求，我会为你提供详细的分析结果。</p>
+                    </div>
+                </div>
+
+                <!-- 对话消息将通过 JS 动态添加 -->
+            </div>
+
+            <!-- 输入区域 -->
+            <div class="input-container">
+                <form id="chat-form">
+                    <textarea
+                        id="user-input"
+                        placeholder="请输入你的数据分析需求..."
+                        rows="1"
+                    ></textarea>
+                    <button type="submit" class="btn btn-primary">发送</button>
+                </form>
+                <div class="input-hints">
+                    <small>提示：你可以询问“查询环宇医疗2025年4月华东区域超声产品各渠道销售收入”、“查询环宇医疗2025年4月华南区域各渠道销售收入”、“查询环宇医疗2025年4月各区域的销售收入”等问题。</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+

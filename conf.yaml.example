@@ -1,0 +1,16 @@
+
+BASIC_MODEL:
+  base_url:
+  model:
+  api_key:
+
+RAG_FLOW:
+  base_url: http://172.20.201.165:8080
+  api_key:
+
+
+RAG_FLOW_DATASETS:
+- dataset_name: kingdeeai_指标元数据(1)
+  dataset_id: 40e7f7f2fc2a11f084153abde70a829c
+  document_name: 指标元数据.jsonl
+  document_id: 40f61a53fc2a11f0b8a43abde70a829c
